@@ -1,5 +1,5 @@
 import { AutoComplete, ColorPicker, ComboBox, Inject, InPlaceEditorComponent } from '@syncfusion/ej2-react-inplace-editor';
-import { DateRangePicker, MultiSelect, Rte, Slider, TimePicker } from '@syncfusion/ej2-react-inplace-editor';
+import { DatePicker, DateTimePicker, DateRangePicker, MultiSelect, Rte, Slider, TimePicker } from '@syncfusion/ej2-react-inplace-editor';
 import * as React from 'react';
 class App extends React.Component {
     frameWorkList = ['Android', 'JavaScript', 'jQuery', 'TypeScript', 'Angular', 'React', 'Vue', 'Ionic'];
@@ -22,13 +22,17 @@ class App extends React.Component {
             <tr>
                 <td className="col-lg-6 col-md-6 col-sm-6 col-xs-6 control-title"> DatePicker </td>
                 <td className="col-lg-6 col-md-6 col-sm-6 col-xs-6">
-                    <InPlaceEditorComponent id='date' mode='Inline' type='Date' value={this.dateValue} model={this.dateModel}/>
+                    <InPlaceEditorComponent id='date' mode='Inline' type='Date' value={this.dateValue} model={this.dateModel}>
+                        <Inject services={[DatePicker]} />
+                    </InPlaceEditorComponent>
                 </td>
             </tr>
             <tr>
                 <td className="col-lg-6 col-md-6 col-sm-6 col-xs-6 control-title"> DateTimePicker </td>
                 <td className="col-lg-6 col-md-6 col-sm-6 col-xs-6">
-                    <InPlaceEditorComponent id='dateTime' mode='Inline' type='DateTime' value={this.dateTimeValue} model={this.dateModel}/>
+                    <InPlaceEditorComponent id='dateTime' mode='Inline' type='DateTime' value={this.dateTimeValue} model={this.dateModel}>
+                        <Inject services={[DateTimePicker]} />
+                    </InPlaceEditorComponent>
                 </td>
             </tr>
             <tr>
