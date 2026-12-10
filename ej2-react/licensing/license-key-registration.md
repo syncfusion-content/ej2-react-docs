@@ -220,6 +220,12 @@ registerLicense('license-key-1-here;license-key-2-here');
 
 > When registering multiple keys, ensure there are no spaces before or after the semicolon separator.
 
+## Automated registration with Agent Skills
+
+If you use an AI coding agent, you can use the `syncfusion-react-license` skill from the `react-ui-components-skills` pack to set up license key registration in your React application.
+
+If you have already registered a license key and still see a license banner or invalid key message, use the `syncfusion-license-doctor` skill to diagnose the issue. Refer to the [Syncfusion License Doctor Skill](https://help.syncfusion.com/common/essential-studio/licensing/license-doctor-skill) documentation for installation and usage details.
+
 ## See Also
 
 * [Licensing FAQ](https://ej2.syncfusion.com/react/documentation/licensing/licensing-troubleshoot)
