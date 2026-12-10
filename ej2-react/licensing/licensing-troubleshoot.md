@@ -79,6 +79,18 @@ The application-registered license key takes priority and is used for license va
 
 It is necessary to reactivate the license key when upgrading Syncfusion<sup style="font-size:70%">&reg;</sup> packages if the license has been registered through the `npx` command.
 
+## Automated troubleshooting with Syncfusion License Doctor
+
+If a license banner or invalid key message persists after checking the steps above, you can use the `syncfusion-license-doctor` skill with an AI coding agent to diagnose the project automatically. It scans for duplicate `ej2-base` packages, late registration, and key mismatches.
+
+Install the skill in your workspace:
+
+```bash
+npx skills add https://github.com/syncfusion/license-doctor-skill.git
+```
+
+For full prerequisites, workflow details, and key-handling rules, refer to the [Syncfusion License Doctor Skill](https://help.syncfusion.com/common/essential-studio/licensing/license-doctor-skill) documentation.
+
 ## Potential causes of licensing errors in applications
 
 Below are the possible reasons that could lead to a license error within the application:
