@@ -1,0 +1,27 @@
+/* Represents the styles for loader */
+#loader {
+    color: #008cff;
+    font-family: 'Helvetica Neue', 'calibiri';
+    font-size: 14px;
+    height: 40px;
+    left: 45%;
+    position: absolute;
+    top: 45%;
+    width: 30%;
+}
+
+#container {
+    margin: 50px auto;
+}
+
+#message {
+    width: 320px;
+    height: 100px;
+    resize: none;
+}
+
+.editor-row {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+}
