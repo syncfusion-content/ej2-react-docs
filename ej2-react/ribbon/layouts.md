@@ -234,7 +234,7 @@ If an invalid value (a non-integer or a number outside `1` to `5`) is assigned t
 
 Set `overflowPriority` on a Ribbon item inside a group's `collections`. In React, pass the enum value as the `overflowPriority` prop of the `RibbonItemDirective`:
 
-```jsx
+```ts
 <RibbonItemDirective type="Button" overflowPriority={RibbonOverflowPriority.Critical} buttonSettings={{ iconCss: "e-icons e-undo", content: "Undo" }}>
 </RibbonItemDirective>
 ```
