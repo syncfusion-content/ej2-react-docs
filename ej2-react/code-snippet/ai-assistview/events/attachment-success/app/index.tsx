@@ -11,7 +11,7 @@ function App() {
 
     const assistInstance = React.useRef<AIAssistViewComponent>(null);
 
-    const attachmentUploadSuccess = (args: UploadingEventArgs) => {
+    const attachmentUploadSuccess = (args: object) => {
         // Your required action here
     };
     

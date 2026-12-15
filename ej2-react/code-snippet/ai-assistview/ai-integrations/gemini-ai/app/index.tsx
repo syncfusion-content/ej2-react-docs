@@ -1,4 +1,4 @@
-import { AIAssistViewComponent, ToolbarItemClickArgs } from '@syncfusion/ej2-react-interactive-chat';
+import { AIAssistViewComponent, ToolbarItemClickedEventArgs } from '@syncfusion/ej2-react-interactive-chat';
 import { GoogleGenerativeAI, GenerateContentResult } from '@google/generative-ai';
 import * as React from 'react';
 import * as ReactDOM from 'react-dom';
@@ -17,7 +17,7 @@ function App() {
     ];
     const bannerTemplate: string = '<div class="banner-content"><div class="e-icons e-assistview-icon"></div><h3>How can I help you today?</h3></div>';
 
-    const toolbarItemClicked = (args: ToolbarItemClickArgs): void => {
+    const toolbarItemClicked = (args: ToolbarItemClickedEventArgs): void => {
         if (args.item.iconCss === 'e-icons e-refresh') {
             if (assistInstance.current) {
                 assistInstance.current.prompts = [];

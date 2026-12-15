@@ -1,4 +1,4 @@
-import { AIAssistViewComponent, PromptRequestEventArgs } from '@syncfusion/ej2-react-interactive-chat';
+import { AIAssistViewComponent, PromptRequestEventArgs, BeforeAttachmentUploadEventArgs } from '@syncfusion/ej2-react-interactive-chat';
 import * as React from 'react';
 import * as ReactDOM from "react-dom";
 
@@ -11,7 +11,7 @@ function App() {
 
     const assistInstance = React.useRef<AIAssistViewComponent>(null);
 
-    const beforeAttachmentUpload = (args: UploadingEventArgs) => {
+    const beforeAttachmentUpload = (args: BeforeAttachmentUploadEventArgs) => {
         // Your required action here
     };
     

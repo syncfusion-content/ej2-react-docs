@@ -31,7 +31,7 @@ In the following example, AI AssistView component rendered with footer toolbar i
 
 ### Toolbar positioning
 
-You can use the [toolbarPosition](https://ej2.syncfusion.com/react/documentation/api/ai-assistview/footerToolbarSettings#toolbarPosition) property to customize footer toolbar position. It has two modes such as `Inline`, and `Bottom`. By default, the toolbarPosition is `Inline`.
+You can use the [toolbarPosition](https://ej2.syncfusion.com/react/documentation/api/ai-assistview/footerToolbarSettings#toolbarPosition) property to customize footer toolbar position. It has two modes such as `Inline`, and `Bottom`. By default, the toolbarPosition is `Bottom`.
 
 By settings toolbarPosition as `Bottom`, footer items will be rendered at the bottom with a dedicated footer area .
 
@@ -209,87 +209,6 @@ In the following example, toolbar item type is set with `Right`.
 
 {% previewsample "page.domainurl/code-snippet/ai-assistview/toolbar-items/align" %}
 
-#### Enabling tab key navigation in toolbar
-
-You can use the [`tabIndex`](https://ej2.syncfusion.com/react/documentation/api/ai-assistview/toolbarItemModel#tabindex) property of a Toolbar item to enable tab key navigation for the item. By default, the user can switch between items using the arrow keys, but the `tabIndex` property allows you to switch between items using the `Tab` and `Shift+Tab` keys as well.
-
-To use the `tabIndex` property, set it for each Toolbar item which you want to enable tab key navigation. The `tabIndex` property should be set to a positive integer value. A value of `0` or a negative value will disable tab key navigation for the item.
-
-For example, to enable tab key navigation for two Toolbar items you can use the following code:
-
-{% raw %}
-```ts
-import { AIAssistViewComponent, PromptRequestEventArgs, ToolbarSettingsModel } from '@syncfusion/ej2-react-interactive-chat';
-import * as React from 'react';
-import * as ReactDOM from "react-dom";
-
-function App() {
-    const assistInstance = React.useRef<AIAssistViewComponent>(null);
-    
-    const toolbarSettings: ToolbarSettingsModel = {
-        items: [
-            { text: "Item 1", tabIndex: 1 },
-            { text: "Item 2", tabIndex: 2 }
-        ]
-    };
-
-    const onPromptRequest = (args: PromptRequestEventArgs) => {
-        setTimeout(() => {
-            let defaultResponse = 'For real-time prompt processing, connect the AIAssistView component to your preferred AI service, such as OpenAI or Azure Cognitive Services. Ensure you obtain the necessary API credentials to authenticate and enable seamless integration.';
-            assistInstance.current.addPromptResponse(defaultResponse);
-          }, 1000);
-    };
-  
-    return (
-        // specifies the tag for render the AI AssistView component
-        <AIAssistViewComponent id="aiAssistView" ref={assistInstance} promptRequest={onPromptRequest} toolbarSettings={toolbarSettings}></AIAssistViewComponent>
-    );
-}
-
-ReactDOM.render(<App />, document.getElementById('container'));
-```
-{% endraw %}
-
-With this configuration, users can switch between toolbar items using Tab and Shift+Tab keys in addition to arrow keys. Items will be navigated in the order specified by the `tabIndex` values.
-
-If you set the `tabIndex` value to 0 for all toolbar items, tab key navigation will be based on element order rather than `tabIndex` values. For example:
-
-{% raw %}
-```ts
-import { AIAssistViewComponent, PromptRequestEventArgs, ToolbarSettingsModel } from '@syncfusion/ej2-react-interactive-chat';
-import * as React from 'react';
-import * as ReactDOM from "react-dom";
-
-function App() {
-
-    const assistInstance = React.useRef<AIAssistViewComponent>(null);
-    
-    const toolbarSettings: ToolbarSettingsModel = {
-        items: [
-            { text: "Item 1", tabIndex: 0 },
-            { text: "Item 2", tabIndex: 0 }
-        ]
-    };
-
-    const onPromptRequest = (args: PromptRequestEventArgs) => {
-        setTimeout(() => {
-            let defaultResponse = 'For real-time prompt processing, connect the AIAssistView component to your preferred AI service, such as OpenAI or Azure Cognitive Services. Ensure you obtain the necessary API credentials to authenticate and enable seamless integration.';
-            assistInstance.current.addPromptResponse(defaultResponse);
-          }, 1000);
-    };
-  
-    return (
-        // specifies the tag for render the AI AssistView component
-        <AIAssistViewComponent id="aiAssistView" ref={assistInstance} promptRequest={onPromptRequest} toolbarSettings={toolbarSettings}></AIAssistViewComponent>
-    );
-}
-
-ReactDOM.render(<App />, document.getElementById('container'));
-```
-{% endraw %}
-
-In this case, the user can switch between the two Toolbar items using the Tab and Shift+Tab keys, and the items will be navigated in the order in which they appear in the DOM.
-
 #### Setting template
 
 You can use the [template](https://ej2.syncfusion.com/react/documentation/api/ai-assistview/toolbarItemModel#template) property to add custom toolbar items with complex content in the AI AssistView.
@@ -377,6 +296,31 @@ In the following example, AI AssistView renders with built-in toolbar items.
 {% endtabs %}
 
 {% previewsample "page.domainurl/code-snippet/ai-assistview/assist-view/prompts" %}
+
+Response feedback lets users rate each response as helpful or unhelpful. A negative rating can include the reasons and a comment, so the feedback tells you what went wrong.
+
+The [enableFeedback](../api/ai-assistview#enablefeedback) property controls whether users can rate responses. The default value is `true`. Set it to `false` to hide the rating actions.
+
+The rating is stored on the response in the [prompts](../api/ai-assistview#prompts) collection:
+
+| Field | Description |
+|---|---|
+| `isResponseHelpful` | `true` when the response was rated helpful, `false` when it was rated unhelpful, and `null` when it was not rated. |
+| `feedbackReasons` | Reasons of an unhelpful rating: `notFactual`, `didntFollow`, `wrongTool`, `tooLong` or `formatting`. |
+| `feedbackComment` | Free text the user added to the rating. |
+
+Set these fields when you load a conversation to show an earlier rating. The [responseFeedback](../api/ai-assistview#responsefeedback) event fires when the user rates a response, and reports new ratings. Use it to send the rating to your own analytics or to your back end.
+
+{% tabs %}
+{% highlight js tabtitle="index.jsx" %}
+{% include code-snippet/ai-assistview/toolbar-items/response-feedback/app/index.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="index.tsx" %}
+{% include code-snippet/ai-assistview/toolbar-items/response-feedback/app/index.tsx %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "page.domainurl/code-snippet/ai-assistview/toolbar-items/response-feedback" %}
 
 #### Setting width
 
