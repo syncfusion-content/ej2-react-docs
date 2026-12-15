@@ -1,4 +1,4 @@
-import { AIAssistViewComponent, PromptRequestEventArgs, RemovingEventArgs } from '@syncfusion/ej2-react-interactive-chat';
+import { AIAssistViewComponent, PromptRequestEventArgs, AttachmentRemovingEventArgs } from '@syncfusion/ej2-react-interactive-chat';
 import * as React from 'react';
 import * as ReactDOM from "react-dom";
 
@@ -11,7 +11,7 @@ function App() {
 
     const assistInstance = React.useRef<AIAssistViewComponent>(null);
 
-    const attachmentRemoving = (args: RemovingEventArgs) => {
+    const attachmentRemoving = (args: AttachmentRemovingEventArgs) => {
         // Your required action here
     };
 

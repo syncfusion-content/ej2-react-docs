@@ -130,7 +130,7 @@ export default function App() {
     <AIAssistViewComponent
       ref={aiAssistViewRef}
       promptRequest={onPromptRequest}
-      toolRegistration={() => {
+      created={() => {
         if (aiAssistViewRef.current) {
           aiAssistViewRef.current.registerToolUI({
             toolName: 'weather-tool',

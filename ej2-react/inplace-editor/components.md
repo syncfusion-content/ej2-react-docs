@@ -17,11 +17,13 @@ The following table lists injectable components and built-in components with the
 | **Injectable Components** | **Built in Components** |
 |-----------------------|---------------------|
 | [AutoComplete](../auto-complete)  (`AutoComplete`)        | [TextBox](../textbox)  (`Text`)             |
-| [ComboBox](../combo-box)  (`ComboBox`)              | [DatePicker](../datepicker)  (`Date`)        |
-| [MultiSelect](../multi-select)   (`MultiSelect`)        | [DateTimePicker](../datetimepicker)   (`DateTime`)     |
-| [TimePicker](../timepicker)   (`Time`)         | [DropDownList](../drop-down-list)  (`DropDownList`)      |
-| [DateRangePicker](../daterangepicker)   (`DateRange`)       | [MaskedTextBox](../maskedtextbox)   (`Mask`)      |
-| [Slider](../slider)   (`Slider`)             | [NumericTextBox](../numerictextbox)   (`Numeric`)    |
+| [ComboBox](../combo-box)  (`ComboBox`)              | [DropDownList](../drop-down-list)  (`DropDownList`)      |
+| [DatePicker](../datepicker)  (`Date`)        | [MaskedTextBox](../maskedtextbox)   (`Mask`)      |
+| [DateTimePicker](../datetimepicker)   (`DateTime`)     | [NumericTextBox](../numerictextbox)   (`Numeric`)    |
+| [MultiSelect](../multi-select)   (`MultiSelect`)        |                     |
+| [TimePicker](../timepicker)   (`Time`)         |                     |
+| [DateRangePicker](../daterangepicker)   (`DateRange`)       |                     |
+| [Slider](../slider)   (`Slider`)             |                     |
 | [Rte](../rich-text-editor)     (`RTE`)              |                     |
 | [ColorPicker](../color-picker)    (`Color`)       |                     |
 
@@ -57,7 +59,7 @@ The following samples demonstrate built-in and injectable React In-place Editor 
 
 Customize component properties and events through the React In-place Editor [model](https://ej2.syncfusion.com/react/documentation/api/inplace-editor#model) property.
 
-In the following code, the [type](https://ej2.syncfusion.com/react/documentation/api/inplace-editor#type) is set to `Date`, and `DatePicker` properties are configured through the [model](https://ej2.syncfusion.com/react/documentation/api/inplace-editor#model) property to customize the [DatePicker](https://ej2.syncfusion.com/react/documentation/api/datepicker) component in the In-place Editor.
+In the following code, the `DatePicker` module is injected, the [type](https://ej2.syncfusion.com/react/documentation/api/inplace-editor#type) is set to `Date`, and `DatePicker` properties are configured through the [model](https://ej2.syncfusion.com/react/documentation/api/inplace-editor#model) property to customize the [DatePicker](https://ej2.syncfusion.com/react/documentation/api/datepicker) component in the In-place Editor.
 
 ```ts
     public model = { showTodayButton: true, placeholder: 'Select Date' };
@@ -69,7 +71,7 @@ In the following code, the [type](https://ej2.syncfusion.com/react/documentation
 
 ```ts
 
-import { InPlaceEditorComponent } from '@syncfusion/ej2-react-inplace-editor';
+import { InPlaceEditorComponent, Inject, DatePicker } from '@syncfusion/ej2-react-inplace-editor';
 import * as React from 'react';
 import './App.css';
 
@@ -78,7 +80,9 @@ class App extends React.Component {
   public value = new Date('04/12/2018');
   public render() {
     return (
-     <InPlaceEditorComponent id='element' model={this.model} type='Date' value={this.value}/>
+     <InPlaceEditorComponent id='element' model={this.model} type='Date' value={this.value}>
+       <Inject services={[DatePicker]} />
+     </InPlaceEditorComponent>
     );
   }
 }
@@ -94,7 +98,7 @@ export default App;
 
 ```ts
 
-import { InPlaceEditorComponent } from '@syncfusion/ej2-react-inplace-editor';
+import { InPlaceEditorComponent, Inject, DatePicker } from '@syncfusion/ej2-react-inplace-editor';
 import * as React from 'react';
 import './App.css';
 
@@ -103,7 +107,9 @@ function App (){
   let value = new Date('04/12/2018');
 
     return (
-     <InPlaceEditorComponent id='element' model={model} type='Date' value={value}/>
+     <InPlaceEditorComponent id='element' model={model} type='Date' value={value}>
+       <Inject services={[DatePicker]} />
+     </InPlaceEditorComponent>
     );
 
 }

@@ -33,9 +33,8 @@ The [bannerTemplate](https://ej2.syncfusion.com/react/documentation/api/ai-assis
 ## Prompt item template
 
 To customize the appearance of prompt items, use the [promptItemTemplate](https://ej2.syncfusion.com/react/documentation/api/ai-assistview#promptitemtemplate). The template's context provides:
+- `message`: The prompt message model
 - `prompt`: The text content of the user's message
-- `toolbarItems`: Available toolbar actions for this prompt
-- `index`: The numerical position of this prompt in the conversation sequence
 
 {% tabs %}
 {% highlight js tabtitle="index.jsx" %}
@@ -54,11 +53,9 @@ To customize the appearance of prompt items, use the [promptItemTemplate](https:
 ## Response item template
 
 The [responseItemTemplate](https://ej2.syncfusion.com/react/documentation/api/ai-assistview#responseitemtemplate) can be utilized to modify the layout of response items. The available context includes :
-- `prompt`: The original user prompt that triggered this response
+- `message`: The response message model
 - `response`: The text content of the AI's response
-- `index`: The numerical position in the conversation
-- `toolbarItems`: Available toolbar actions for this response
-- `output`: Additional output data associated with the response
+- `running`: `true` while the response is still being generated
 
 {% tabs %}
 {% highlight js tabtitle="index.jsx" %}
@@ -96,7 +93,7 @@ The [responseAnimationTemplate](../api/ai-assistview#responseanimationtemplate) 
 
 For customizing the prompt suggestion items, the [promptSuggestionItemTemplate](https://ej2.syncfusion.com/react/documentation/api/ai-assistview#promptsuggestionitemtemplate) property can be implemented. The context for this template includes :
 - `index`: The position of this suggestion in the suggestions list
-- `promptSuggestion`: The suggestion object containing text and other properties
+- `promptSuggestion`: The suggestion text (the `label` of an object item, or the string item)
 
 {% tabs %}
 {% highlight js tabtitle="index.jsx" %}

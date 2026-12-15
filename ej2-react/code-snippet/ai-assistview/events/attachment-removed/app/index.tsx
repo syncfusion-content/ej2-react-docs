@@ -11,7 +11,7 @@ function App() {
 
     const assistInstance = React.useRef<AIAssistViewComponent>(null);
 
-    const attachmentRemoved = (args: UploadingEventArgs) => {
+    const attachmentRemoved = (args: object) => {
         // Your required action here
     };
     

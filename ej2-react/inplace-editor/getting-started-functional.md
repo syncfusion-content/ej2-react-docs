@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Getting Started with React In-place Editor | Syncfusion
+title: React In-place Editor with Functional Components | Syncfusion
 description: Learn how to build the Syncfusion React In-place Editor using a functional component with create-react-app, configure dependencies, and render a DropDownList.
 control: In-place Editor
 platform: ej2-react
@@ -8,7 +8,7 @@ documentation: ug
 domainurl: ##DomainURL##
 ---
 
-# Getting Started with React In-place Editor
+# React In-place Editor with Functional Components
 
 This section briefly explains about how to create a simple React In-place Editor and demonstrate the basic usage of the React In-place Editor component.
 
@@ -151,7 +151,7 @@ In the below sample, [`type`](https://ej2.syncfusion.com/react/documentation/api
 
 ```ts
 
-import { InPlaceEditorComponent } from '@syncfusion/ej2-react-inplace-editor';
+import { InPlaceEditorComponent, Inject, DatePicker } from '@syncfusion/ej2-react-inplace-editor';
 import * as React from 'react';
 import './App.css';
 
@@ -160,7 +160,9 @@ function App() {
   const value: Date = new Date('04/12/2018');
 
   return (
-    <InPlaceEditorComponent id='element' model={model} type='Date' value={value}/>
+    <InPlaceEditorComponent id='element' model={model} type='Date' value={value}>
+      <Inject services={[DatePicker]} />
+    </InPlaceEditorComponent>
   );
 }
 

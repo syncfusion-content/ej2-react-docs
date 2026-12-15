@@ -1,4 +1,4 @@
-import { InPlaceEditorComponent } from '@syncfusion/ej2-react-inplace-editor';
+import { InPlaceEditorComponent, Inject, DatePicker } from '@syncfusion/ej2-react-inplace-editor';
 import * as React from 'react';
 
 class App extends React.Component {
@@ -25,7 +25,9 @@ class App extends React.Component {
                 <tr>
                     <td>Date of Birth</td>
                     <td className='left'>
-                        <InPlaceEditorComponent id='dateofbirth' type="Date" mode='Inline' value={this.dateValue} model={this.dateModel}/>
+                        <InPlaceEditorComponent id='dateofbirth' type="Date" mode='Inline' value={this.dateValue} model={this.dateModel}>
+                            <Inject services={[DatePicker]} />
+                        </InPlaceEditorComponent>
                     </td>
                 </tr>
                 <tr>

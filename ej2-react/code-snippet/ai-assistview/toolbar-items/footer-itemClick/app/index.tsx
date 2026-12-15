@@ -14,7 +14,7 @@ function App() {
     ];
 
     const footerToolbarSettings: FooterToolbarSettingsModel = {
-        itemClicked: (args: ToolbarItemClickedEventArgs) => {
+        itemClick: (args: ToolbarItemClickedEventArgs) => {
             // Your required action here
         }
     };
