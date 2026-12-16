@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Conversation Manager in React AI AssistView | Syncfusion®
-description: Reference for the Conversation Manager primitive: conversations, sections, search, branches, import and export, with events and methods in React applications.
+description: "Reference for the Conversation Manager primitive: conversations, sections, search, branches, import and export, with events and methods in React applications."
 platform: ej2-react
 control: AI AssistView
 documentation: ug

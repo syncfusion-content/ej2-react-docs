@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Citation Viewer in React AI AssistView | Syncfusion®
-description: Reference for the Citation Viewer primitive: sources, regions, metadata, navigation, events and methods for showing answer sources in React applications.
+description: "Reference for the Citation Viewer primitive: sources, regions, metadata, navigation, events and methods for showing answer sources in React applications."
 platform: ej2-react
 control: AI AssistView
 documentation: ug

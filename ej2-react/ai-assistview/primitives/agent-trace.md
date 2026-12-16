@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Agent Trace in React AI AssistView | Syncfusion®
-description: Reference for the Agent Trace primitive: spans, filters, selection, expansion and scrolling for inspecting agent runs in React applications.
+description: "Reference for the Agent Trace primitive: spans, filters, selection, expansion and scrolling for inspecting agent runs in React applications."
 platform: ej2-react
 control: AI AssistView
 documentation: ug

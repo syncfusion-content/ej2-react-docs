@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Exporting and Importing in React Form Builder component | Syncfusion
-description: Learn how to export and import forms in the React Form Builder component. Use export to reuse the generated form schema in the Form Renderer component, and import to continue editing an existing schema in the Form Builder component.
+description: Learn how to import and export form schemas in the React Form Builder component to reuse forms in Form Renderer or edit existing form schemas.
 platform: ej2-react
 control: Exporting and Importing
 documentation: ug
@@ -18,7 +18,7 @@ You can export the generated form schema by clicking the **Export** button in th
 
 You can use the exported schema in the Form Renderer control to render the same form at runtime.
 
-## Disabling the export
+### Disabling the export
 
 Exporting can be disabled in the Form Builder component by setting the `allowExport` property to `false`. The default value of the property is `true`.
 
@@ -35,11 +35,52 @@ Exporting can be disabled in the Form Builder component by setting the `allowExp
 {% endhighlight %}
 {% endtabs %}
 
-The output will appear as follows:
-
 ![Disabling the export](./images/form-builder-export.png)
 
 ## Import form schema
+
+A form schema can be imported into the Form Builder component using the **Import** button in the top toolbar. This feature allows users to load a complete form schema, reuse previously exported schemas, and modify them as needed.
+
+![Import schema dialog](./images/form-builder-import-schema.png)
+
+The import process validates the schema before applying it to the Form Builder. If the JSON is invalid or the schema is unsupported, the import is rejected, and the existing form remains unchanged.
+
+File upload is disabled by default. Set `enableFileUploadImport` to `true` to enable the upload option.
+
+{% tabs %}
+{% highlight ts tabtitle="App.tsx" %}
+
+import { FormBuilderComponent } from '@syncfusion/ej2-react-form-builder';
+
+function App() {
+    return (
+        <div id="formbuilder">
+            <FormBuilderComponent enableFileUploadImport={true} />
+        </div>
+    );
+}
+
+export default App;
+
+{% endhighlight %}
+{% highlight js tabtitle="App.jsx" %}
+
+import { FormBuilderComponent } from '@syncfusion/ej2-react-form-builder';
+
+function App() {
+    return (
+        <div id="formbuilder">
+            <FormBuilderComponent enableFileUploadImport={true} />
+        </div>
+    );
+}
+
+export default App;
+
+{% endhighlight %}
+{% endtabs %}
+
+### Setting form schema programmatically
 
 To import a form, assign the exported schema to the `schema` property of the Form Builder. This loads the form definition into the builder so that you can continue editing it.
 
@@ -208,4 +249,4 @@ export default function App() {
 {% endhighlight %}
 {% endtabs %}
 
-![Import from schema](./images/form-builder-import-schema.png)
+![Import schema property](./images/form-builder-schema-import.png)

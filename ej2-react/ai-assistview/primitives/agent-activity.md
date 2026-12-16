@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Agent Activity in React AI AssistView | Syncfusion®
-description: Reference for the Agent Activity primitive: status, steps, progress, pause, resume, stop and retry controls for showing a running agent in React applications.
+description: "Reference for the Agent Activity primitive: status, steps, progress, pause, resume, stop and retry controls for showing a running agent in React applications."
 platform: ej2-react
 control: AI AssistView
 documentation: ug
