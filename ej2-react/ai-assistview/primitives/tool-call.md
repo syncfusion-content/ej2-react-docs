@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Tool Call in React AI AssistView | Syncfusion®
-description: Reference for the Tool Call primitive: tool name, status, input and output, approval, progress, retry and cancel for an agent's tool call in React.
+description: "Reference for the Tool Call primitive: tool name, status, input and output, approval, progress, retry and cancel for an agent's tool call in React."
 platform: ej2-react
 control: AI AssistView
 documentation: ug

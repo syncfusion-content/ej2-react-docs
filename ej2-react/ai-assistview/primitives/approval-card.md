@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Approval Card in React AI AssistView | Syncfusion®
-description: Reference for the Approval Card primitive: preview, affected items, editable fields, decisions and expiry for approving agent actions in React applications.
+description: "Reference for the Approval Card primitive: preview, affected items, editable fields, decisions and expiry for approving agent actions in React applications."
 platform: ej2-react
 control: AI AssistView
 documentation: ug

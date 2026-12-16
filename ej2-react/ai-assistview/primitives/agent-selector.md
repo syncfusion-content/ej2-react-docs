@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Agent Selector in React AI AssistView | Syncfusion®
-description: Reference for the Agent Selector primitive: agents, tools, mode, display, properties, events and methods for choosing an agent in React applications.
+description: "Reference for the Agent Selector primitive: agents, tools, mode, display, properties, events and methods for choosing an agent in React applications."
 platform: ej2-react
 control: AI AssistView
 documentation: ug

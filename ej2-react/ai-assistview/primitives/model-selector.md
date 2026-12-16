@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Model Selector in React AI AssistView | Syncfusion®
-description: Reference for the Model Selector primitive: models, providers, profiles, properties, events and methods for choosing a model in React applications.
+description: "Reference for the Model Selector primitive: models, providers, profiles, properties, events and methods for choosing a model in React applications."
 platform: ej2-react
 control: AI AssistView
 documentation: ug

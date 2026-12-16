@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Prompt Input in React AI AssistView | Syncfusion®
-description: Reference for the Prompt Input primitive: attachments, context items, toolbar items, dictation and sending, with properties, events and methods for React.
+description: "Reference for the Prompt Input primitive: attachments, context items, toolbar items, dictation and sending, with properties, events and methods for React."
 platform: ej2-react
 control: AI AssistView
 documentation: ug
