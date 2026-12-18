@@ -297,6 +297,27 @@ In the following example, AI AssistView renders with built-in toolbar items.
 
 {% previewsample "page.domainurl/code-snippet/ai-assistview/assist-view/prompts" %}
 
+#### Setting width
+
+You can use the [width](https://ej2.syncfusion.com/react/documentation/api/ai-assistview/responseToolbarSettings#width) property to set the width of the response toolbar in the AI AssistView.
+
+#### Item clicked
+
+The [itemClicked](https://ej2.syncfusion.com/react/documentation/api/ai-assistview/responseToolbarSettings#itemclicked) event is triggered when the response toolbar item is clicked.
+
+{% tabs %}
+{% highlight js tabtitle="index.jsx" %}
+{% include code-snippet/ai-assistview/toolbar-items/response-itemClick/app/index.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="index.tsx" %}
+{% include code-snippet/ai-assistview/toolbar-items/response-itemClick/app/index.tsx %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "page.domainurl/code-snippet/ai-assistview/toolbar-items/response-itemClick" %}
+
+### Response feedback
+
 Response feedback lets users rate each response as helpful or unhelpful. A negative rating can include the reasons and a comment, so the feedback tells you what went wrong.
 
 The [enableFeedback](../api/ai-assistview#enablefeedback) property controls whether users can rate responses. The default value is `true`. Set it to `false` to hide the rating actions.
@@ -321,25 +342,6 @@ Set these fields when you load a conversation to show an earlier rating. The [re
 {% endtabs %}
 
 {% previewsample "page.domainurl/code-snippet/ai-assistview/toolbar-items/response-feedback" %}
-
-#### Setting width
-
-You can use the [width](https://ej2.syncfusion.com/react/documentation/api/ai-assistview/responseToolbarSettings#width) property to set the width of the response toolbar in the AI AssistView.
-
-#### Item clicked
-
-The [itemClicked](https://ej2.syncfusion.com/react/documentation/api/ai-assistview/responseToolbarSettings#itemclicked) event is triggered when the response toolbar item is clicked.
-
-{% tabs %}
-{% highlight js tabtitle="index.jsx" %}
-{% include code-snippet/ai-assistview/toolbar-items/response-itemClick/app/index.jsx %}
-{% endhighlight %}
-{% highlight ts tabtitle="index.tsx" %}
-{% include code-snippet/ai-assistview/toolbar-items/response-itemClick/app/index.tsx %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "page.domainurl/code-snippet/ai-assistview/toolbar-items/response-itemClick" %}
 
 ### Regenerate responses
 

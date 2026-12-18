@@ -10,7 +10,7 @@ domainurl: ##DomainURL##
 
 # Syncfusion® CLI in React
 
-The **Syncfusion<sup style="font-size:70%">&reg;</sup> CLI** is a command-line tool that helps developers create, configure, and manage React projects with Syncfusion<sup style="font-size:70%">&reg;</sup> React components. It simplifies project setup by enabling developers to scaffold React applications, add ready-to-use Syncfusion<sup style="font-size:70%">&reg;</sup> React components, configure themes, set up Syncfusion<sup style="font-size:70%">&reg;</sup> MCP assistants, and install Syncfusion<sup style="font-size:70%">&reg;</sup> component skills, manage Syncfusion accounts and licenses, and check for CLI updates.
+The **Syncfusion<sup style="font-size:70%">&reg;</sup> CLI** is a command-line tool that helps developers create, configure, and manage React projects with Syncfusion<sup style="font-size:70%">&reg;</sup> React components. It simplifies project setup by enabling developers to scaffold React applications, add ready-to-use Syncfusion<sup style="font-size:70%">&reg;</sup> React components, configure themes, set up Syncfusion<sup style="font-size:70%">&reg;</sup> MCP assistants, install Syncfusion<sup style="font-size:70%">&reg;</sup> component skills, manage Syncfusion accounts and licenses, and check for CLI updates.
 
 For React development, the Syncfusion<sup style="font-size:70%">&reg;</sup> CLI supports project creation with **Vite** and **Next.js**. By using the Syncfusion<sup style="font-size:70%">&reg;</sup> CLI, developers can reduce manual configuration effort and quickly start building React projects with a recommended project structure, predefined templates, and the required component setup.
 
@@ -78,7 +78,7 @@ The interactive menu displays the available CLI actions grouped by category.
   🤖 AI & SKILLS
        Setup Model Context Protocol (MCP)                sf mcp init
        Add component skills to AI Agent                  sf skills install
-       
+
   🔑 LICENSE MANAGEMENT
        License & Account Management                      sf license
 

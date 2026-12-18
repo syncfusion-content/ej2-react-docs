@@ -257,6 +257,8 @@ export default function App() {
 
 Dragging a template onto the canvas inserts the entire set of components defined by the template's schema. Submit buttons within templates are filtered out to prevent duplicate submit buttons.
 
+The output will appear as follows:
+
 ![Templates tab](./images/form-builder-form-templates.png)
 
 ## Customizing the toolbox items
