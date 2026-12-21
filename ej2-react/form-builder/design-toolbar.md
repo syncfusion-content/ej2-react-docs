@@ -64,16 +64,17 @@ Use `designToolbarSettings` to configure the design toolbar's orientation and po
 {% tabs %}
 {% highlight ts tabtitle="App.tsx" %}
 
-import { FormBuilderComponent } from '@syncfusion/ej2-react-form-builder';
+import { FormBuilderComponent, DesignToolbarSettingsModel } from '@syncfusion/ej2-react-form-builder';
 
 function App() {
+    const designToolbarSettings: DesignToolbarSettingsModel = {
+      orientation: 'Vertical',
+      position: 'TopRight'
+    };
     return (
         <div id="formbuilder">
             <FormBuilderComponent
-                designToolbarSettings={{
-                    orientation: 'Vertical',
-                    position: 'TopRight'
-                }}
+                designToolbarSettings={designToolbarSettings}
             />
         </div>
     );
@@ -87,18 +88,18 @@ export default App;
 import { FormBuilderComponent } from '@syncfusion/ej2-react-form-builder';
 
 function App() {
+    const designToolbarSettings = {
+      orientation: 'Vertical',
+      position: 'TopRight'
+    };
     return (
         <div id="formbuilder">
             <FormBuilderComponent
-                designToolbarSettings={{
-                    orientation: 'Vertical',
-                    position: 'TopRight'
-                }}
+                designToolbarSettings={designToolbarSettings}
             />
         </div>
     );
 }
-
 export default App;
 
 {% endhighlight %}

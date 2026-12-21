@@ -31,12 +31,21 @@ import { useRef } from 'react';
 import {
     AIAssistance,
     AIAssistantPromptRequestArgs,
+    AIAssistantSettingsModel,
     FormBuilderComponent,
     Inject
 } from '@syncfusion/ej2-react-form-builder';
 
 function App() {
     const builderRef = useRef<FormBuilderComponent>(null);
+
+    const aiAssistantSettings: AIAssistantSettingsModel = {
+      enable: true,
+      promptSuggestions: [
+        'Create an Employee Registration form',
+        'Create an Event Registration form for a technical conference'
+      ]
+    }
 
     const onPromptRequest = async (
         args: AIAssistantPromptRequestArgs
@@ -64,21 +73,7 @@ function App() {
         <div id="formbuilder">
             <FormBuilderComponent
                 ref={builderRef}
-                schema={{
-                    properties: {},
-                    layout: [],
-                    settings: {
-                        name: 'Untitled Form',
-                        width: '100%'
-                    }
-                }}
-                aiAssistantSettings={{
-                    enable: true,
-                    promptSuggestions: [
-                        'Create an Employee Registration form',
-                        'Create an Event Registration form for a technical conference'
-                    ]
-                }}
+                aiAssistantSettings={aiAssistantSettings}
                 aiAssistantPromptRequest={onPromptRequest}
             >
                 <Inject services={[AIAssistance]} />
@@ -108,6 +103,14 @@ import {
 function App() {
     const builderRef = useRef(null);
 
+    const aiAssistantSettings = {
+      enable: true,
+      promptSuggestions: [
+        'Create an Employee Registration form',
+        'Create an Event Registration form for a technical conference'
+      ]
+    }
+
     const onPromptRequest = async (args) => {
         const response = await getAIResponse(args.prompt);
 
@@ -132,21 +135,7 @@ function App() {
         <div id="formbuilder">
             <FormBuilderComponent
                 ref={builderRef}
-                schema={{
-                    properties: {},
-                    layout: [],
-                    settings: {
-                        name: 'Untitled Form',
-                        width: '100%'
-                    }
-                }}
-                aiAssistantSettings={{
-                    enable: true,
-                    promptSuggestions: [
-                        'Create an Employee Registration form',
-                        'Create an Event Registration form for a technical conference'
-                    ]
-                }}
+                aiAssistantSettings={aiAssistantSettings}
                 aiAssistantPromptRequest={onPromptRequest}
             >
                 <Inject services={[AIAssistance]} />
@@ -177,42 +166,38 @@ The following example demonstrates how to configure suggested prompts to help us
 {% tabs %}
 {% highlight ts tabtitle="App.tsx" %}
 
-<FormBuilderComponent
-    aiAssistantSettings={{
-        enable: true,
-        placeholder: 'Create a customer feedback form',
-        promptSuggestions: [
-            'Create a registration form',
-            'Add contact details and consent fields'
-        ],
-        prompts: [
-            {
-                prompt: 'Create a login form',
-                response: 'A login form with email, password, and submit fields'
-            }
-        ]
-    }}
-/>
+const aiAssistantSettings: AIAssistantSettingsModel = {
+    enable: true,
+    placeholder: 'Create a customer feedback form',
+    promptSuggestions: [
+        'Create a registration form',
+        'Add contact details and consent fields'
+    ],
+    prompts: [
+        {
+            prompt: 'Create a login form',
+            response: 'A login form with email, password, and submit fields'
+        }
+    ]
+}
 
 {% endhighlight %}
 {% highlight js tabtitle="App.jsx" %}
 
-<FormBuilderComponent
-    aiAssistantSettings={{
-        enable: true,
-        placeholder: 'Create a customer feedback form',
-        promptSuggestions: [
-            'Create a registration form',
-            'Add contact details and consent fields'
-        ],
-        prompts: [
-            {
-                prompt: 'Create a login form',
-                response: 'A login form with email, password, and submit fields'
-            }
-        ]
-    }}
-/>
+const aiAssistantSettings = {
+    enable: true,
+    placeholder: 'Create a customer feedback form',
+    promptSuggestions: [
+        'Create a registration form',
+        'Add contact details and consent fields'
+    ],
+    prompts: [
+        {
+            prompt: 'Create a login form',
+            response: 'A login form with email, password, and submit fields'
+        }
+    ]
+}
 
 {% endhighlight %}
 {% endtabs %}
@@ -242,6 +227,10 @@ The `aiAssistantPromptRequest` event is raised when an author submits a prompt. 
 
 import { AIAssistantPromptRequestArgs } from '@syncfusion/ej2-react-form-builder';
 
+const aiAssistantSettings: AIAssistantSettingsModel = {
+  enable: true
+}
+
 const onPromptRequest = (
     args: AIAssistantPromptRequestArgs
 ): void => {
@@ -250,12 +239,16 @@ const onPromptRequest = (
 };
 
 <FormBuilderComponent
-    aiAssistantSettings={{ enable: true }}
+    aiAssistantSettings={aiAssistantSettings}
     aiAssistantPromptRequest={onPromptRequest}
 />
 
 {% endhighlight %}
 {% highlight js tabtitle="App.jsx" %}
+
+const aiAssistantSettings = {
+  enable: true
+}
 
 const onPromptRequest = (args) => {
     console.log(args.prompt);
@@ -263,7 +256,7 @@ const onPromptRequest = (args) => {
 };
 
 <FormBuilderComponent
-    aiAssistantSettings={{ enable: true }}
+    aiAssistantSettings={aiAssistantSettings}
     aiAssistantPromptRequest={onPromptRequest}
 />
 
