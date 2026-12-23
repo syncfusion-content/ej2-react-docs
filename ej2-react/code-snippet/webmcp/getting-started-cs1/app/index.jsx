@@ -1,7 +1,7 @@
 import * as React from 'react';
 import { createRoot } from 'react-dom/client';
 import { useRef } from 'react';
-import { GridComponent, Inject, Sort, Filter, Page } from '@syncfusion/ej2-react-grids';
+import { GridComponent, Inject, Sort, Filter } from '@syncfusion/ej2-react-grids';
 import { WebMcp, GridWebMcp, useWebMcp } from '@syncfusion/ej2-react-webmcp';
 
 const orders = [
@@ -32,14 +32,13 @@ function App() {
             dataSource={orders}
             allowSorting={true}
             allowFiltering={true}
-            allowPaging={true}
             columns={[
                     { field: 'OrderID', headerText: 'Order ID', isPrimaryKey: true, width: 100 },
                     { field: 'CustomerName', headerText: 'Customer', width: 150 },
                     { field: 'ShipCity', headerText: 'Ship City', width: 130 },
                     { field: 'Freight', headerText: 'Freight', format: 'C2', width: 100 }
                 ]}>
-            <Inject services={[Sort, Filter, Page]} />
+            <Inject services={[Sort, Filter]} />
         </GridComponent>
     );
 }
