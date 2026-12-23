@@ -8,7 +8,7 @@ function App() {
 
     const onPromptRequest = (args: PromptRequestEventArgs) => {
         setTimeout(() => {
-            let defaultResponse = 'The quadratic formula gives the roots of $ax^2 + bx + c = 0$:\n\n$$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$$';
+            let defaultResponse = 'The quadratic formula gives the roots of $ax^2 + bx + c = 0$:\n\n$$\nx = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\n$$';
             assistInstance.current.addPromptResponse(defaultResponse, true);
         }, 1000);
     };
@@ -16,7 +16,7 @@ function App() {
     return (
         // specifies the tag for render the AI AssistView component
         <div className="math-aiassistview">
-            <AIAssistViewComponent id="aiAssistView" ref={assistInstance} promptRequest={onPromptRequest} promptSuggestions={['Derive the quadratic formula']}></AIAssistViewComponent>
+            <AIAssistViewComponent id="aiAssistView" ref={assistInstance} libraryLoaders={{ katex: () => System.import('katex') }} promptRequest={onPromptRequest} promptSuggestions={['Derive the quadratic formula']}></AIAssistViewComponent>
         </div>
     );
 }
