@@ -13,7 +13,7 @@ function App() {
     // Registers the Kanban while App is mounted, and removes it on unmount.
     useWebMcp(control, {
         name: 'kanban',
-        context: () => ({ userId: 'u-101', roles: ['Reader'] }),
+        context: () => ({ userId: 'u-101', roles: ['Editor'] }),
         rolePermissions: {
             Reader: ['kanban.cards.read', 'kanban.dialog.update', 'kanban.view.update'],
             Editor: ['kanban.cards.create', 'kanban.cards.delete', 'kanban.cards.read', 'kanban.cards.update', 'kanban.columns.create', 'kanban.columns.delete', 'kanban.dialog.update', 'kanban.view.update']

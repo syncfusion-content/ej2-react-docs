@@ -24,7 +24,7 @@ function App() {
     return (
         <PdfViewerComponent ref={control}
             documentPath="https://cdn.syncfusion.com/content/pdf/pdf-succinctly.pdf"
-            resourceUrl="https://cdn.syncfusion.com/ej2/35.1.37/dist/ej2-pdfviewer-lib"
+            resourceUrl="https://cdn.syncfusion.com/ej2/36.1.28/dist/ej2-pdfviewer-lib"
             height="500px">
             <Inject services={[Toolbar, Magnification, Navigation, TextSearch, TextSelection, Annotation, FormFields, FormDesigner, BookmarkView, ThumbnailView, Print]} />
         </PdfViewerComponent>
