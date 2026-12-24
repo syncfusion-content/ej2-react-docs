@@ -20,7 +20,7 @@ Once connected, a user can ask the AI assistant to:
 * Update, add or delete records, after the user approves.
 * Export the data to Excel, CSV or PDF, copy it, or print it, after the user approves.
 
-## Step 1: Register the Data Grid
+## Register the Data Grid
 
 Add the Data Grid to the page. Then load the Grid tools with `WebMcp.Inject(GridWebMcp)` and connect the Grid with the `useWebMcp` hook.
 
@@ -42,11 +42,13 @@ The options in this sample mean:
 | Option | What it does |
 |---|---|
 | `name` | The name the AI assistant sees. Tools appear as `orders_sortByColumn` and so on. |
-| `context` | Returns the signed-in user and their roles. Here the user has the `Reader` role. |
+| `context` | Returns the signed-in user and their roles. Here the user has the `Editor` role, so the AI assistant can add, edit and delete records. For a read-only user, return `roles: ['Reader']` instead. |
 | `rolePermissions` | Lists what each role may do. `Reader` can read and change the view; `Editor` can also change and export data. See [Permissions](#permissions). |
 | `onApprove` | Asks the user to approve before a change or export runs. The tool runs only when it returns `true`. See [Approvals](../approvals). |
 
-## Step 2: Enable the Grid features
+> This sample turns on sorting, filtering and editing (`editSettings` and `toolbar`, with the `Edit` and `Toolbar` modules), so the AI assistant can sort, filter, add, edit and delete records. To use other tools, turn on their features as shown in the next step.
+
+## Enable the Grid features
 
 Each tool uses a Grid feature. If the feature is off, the tool fails with a message that names what is missing. Inject the module and set the property for the tools your app uses.
 
@@ -234,7 +236,7 @@ More in [Prompt examples](../prompt-examples).
 
 ## See also
 
-* [All components](../controls)
+* [All components](../all-controls)
 * [Tree Grid](./tree-grid)
 * [Approvals](../approvals)
 * [Protect data fields](../protect-data-fields)
