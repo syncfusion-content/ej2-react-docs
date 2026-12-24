@@ -114,4 +114,4 @@ useWebMcp(grid, {
 ## See also
 
 * [Roles and permissions](./roles-and-permissions)
-* [All components](./all-controls)
+* [Supported components](./all-controls)
